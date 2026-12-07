@@ -1,0 +1,11 @@
+OBJ/
+Listings/
+*.uvoptx
+*.uvguix.*
+*.crf
+*.dep
+*.o
+*.axf
+*.hex
+*.map
+*.bak
